@@ -1,0 +1,10 @@
+{
+  "tests": false,
+  "run_cargo": false,
+  "package": {
+    "cbindgen": {
+      "device_supported": false,
+      "host_first_multilib": true
+    }
+  }
+}
